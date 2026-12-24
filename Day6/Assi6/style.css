@@ -1,0 +1,101 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body
+{
+    background-color: rgb(234, 245, 245);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+div
+{
+    background-color: white;
+    /* align-content: center; */
+    text-align: center;
+    display: block;
+    border-radius: 15px;
+    width:75%;
+    max-width: 500px;
+    padding: 12px;  
+    /* align-items: center;  */
+    margin: auto;
+}
+
+.c1
+{
+    background-color: green;
+    color: white;
+}
+
+.c2
+{
+    background-color: red;
+    color: white;
+}
+
+.c3
+{
+    background-color: rgb(70, 65, 65);
+    color: white;
+}
+
+h1
+{
+   background-color: rgba(234, 234, 234, 0.607);
+   height:auto;
+   text-align: center;
+   align-content: center;
+   width: 100%;
+   /* justify-content: center; */
+   display: block;
+   /* align-items: center; */
+    font-size: 38px;
+    margin-bottom: 30px;
+    margin-top: 0;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+h2 {
+    padding: 10px;
+    margin: 5px 0 25px;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 14px;
+}
+
+.values {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.values div {
+    width: 33.33%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+}
+
+.values h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+
+
